@@ -61,3 +61,9 @@ A web-based Library Management System developed using PHP and MySQL.
 ## 👨‍💻 Developer
 
 Developed as a BCA project.
+
+## 📸 Screenshots
+
+### Dashboard
+
+![Library Management System Dashboard](dashboard.png)
