@@ -1,0 +1,344 @@
+body{
+    background:#f4f6f9;
+    margin:0;
+    padding:0;
+    overflow-x:hidden;
+}
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    position:fixed;
+    left:0;
+    top:0;
+    background:#1f2937;
+    overflow-y:auto;
+}
+
+.main{
+    margin-left:250px;
+}
+
+.content{
+    padding:20px;
+}
+
+.card{
+    border-radius:10px;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+table{
+    width:100%;
+}
+
+@media (max-width:992px){
+
+.sidebar{
+    width:220px;
+}
+
+.main{
+    margin-left:220px;
+}
+
+}
+
+@media (max-width:768px){
+
+.sidebar{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+.main{
+    margin-left:0;
+}
+
+.content{
+    padding:15px;
+}
+
+.card{
+    margin-bottom:15px;
+}
+
+}
+
+@media (max-width:576px){
+
+.content{
+    padding:10px;
+}
+
+h1,h2,h3,h4,h5{
+    font-size:20px;
+}
+
+.btn{
+    width:100%;
+    margin-bottom:10px;
+}
+
+}
+
+/* Responsive Tables */
+.table-responsive{
+    overflow-x:auto;
+}
+
+/* Form Controls */
+.form-control,
+.form-select{
+    width:100%;
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+.navbar{
+    padding:10px;
+}
+
+.sidebar h3{
+    font-size:22px;
+}
+
+.sidebar a{
+    padding:12px 15px;
+    font-size:16px;
+}
+
+.content{
+    padding:10px;
+}
+
+.card{
+    margin-bottom:15px;
+}
+
+}
+
+/* Small Mobile */
+@media (max-width:576px){
+
+.container,
+.container-fluid{
+    padding-left:10px;
+    padding-right:10px;
+}
+
+h1,h2,h3,h4,h5{
+    font-size:18px;
+}
+
+.btn{
+    width:100%;
+}
+
+}
+
+/* Mobile Sidebar */
+.menu-btn{
+    display:none;
+}
+
+@media (max-width:768px){
+
+.sidebar{
+    position:fixed;
+    left:-260px;
+    top:0;
+    width:250px;
+    height:100%;
+    z-index:1050;
+    transition:0.3s;
+}
+
+.sidebar.active{
+    left:0;
+}
+
+.main{
+    margin-left:0;
+}
+
+.menu-btn{
+    display:inline-block;
+}
+
+}
+
+@media (max-width:768px){
+
+.card{
+    margin-bottom:15px;
+}
+
+.table{
+    font-size:14px;
+}
+
+.btn{
+    margin-bottom:8px;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+}
+
+/* Sidebar Menu Styling */
+
+.sidebar h3{
+    color:white;
+    text-align:center;
+    margin:0 0 30px 0;
+    padding:0 10px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:14px 20px;
+    font-size:15px;
+}
+
+.sidebar a:hover{
+    background:#0d6efd;
+    color:white;
+}
+
+.sidebar a i{
+    margin-right:8px;
+}
+
+.sidebar a.bg-primary{
+    color:white !important;
+}
+
+.sidebar a.text-danger{
+    color:#ff6b6b !important;
+}
+
+.sidebar a.text-danger:hover{
+    color:white !important;
+    background:#dc3545;
+}
+
+/* Dashboard Cards Responsive */
+
+@media (max-width:768px){
+
+    .row.g-4 > .col-6{
+        padding-left:6px;
+        padding-right:6px;
+    }
+
+    .card{
+        margin-bottom:10px;
+    }
+
+    .card h6{
+        font-size:13px;
+    }
+
+    .card h2{
+        font-size:22px;
+    }
+
+    .card .fs-1{
+        font-size:28px !important;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width:576px){
+
+    .row.g-4{
+        --bs-gutter-x:10px;
+        --bs-gutter-y:10px;
+    }
+
+    .card{
+        padding:12px !important;
+    }
+
+    .card h6{
+        font-size:12px;
+    }
+
+    .card h2{
+        font-size:20px;
+    }
+
+    .card .fs-1{
+        font-size:24px !important;
+    }
+
+}
+
+.dashboard-navbar{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.welcome-admin{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+@media (max-width:768px){
+
+    .dashboard-navbar{
+        gap:8px;
+        white-space:nowrap;
+    }
+
+    .dashboard-navbar h4{
+        font-size:17px;
+    }
+
+    .welcome-admin{
+        gap:5px;
+        font-size:12px;
+    }
+
+    .menu-btn{
+        padding:5px 10px;
+        font-size:16px;
+        margin:0;
+        width:auto !important;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .dashboard-navbar h4{
+        font-size:15px;
+    }
+
+    .welcome-admin{
+        font-size:11px;
+    }
+
+    .menu-btn{
+        padding:4px 8px;
+    }
+
+}
